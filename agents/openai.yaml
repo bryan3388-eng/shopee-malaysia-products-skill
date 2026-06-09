@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee Malaysia Products"
+  short_description: "Analyze Shopee Malaysia trending product data"
+  default_prompt: "Analyze Shopee Malaysia trending products and produce a clean table with pricing, demand, competition, and opportunity insights."
